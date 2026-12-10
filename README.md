@@ -1,35 +1,39 @@
 # Project SENTRI Projects
-The Projects repository contains initiatives developed under Project SENTRI to promote awareness, education, and exploration of AI safety and responsible AI.
-Projects may include awareness campaigns, educational resources, technical demonstrations, and collaborative initiatives.
-The goal of these projects is to make AI safety concepts more accessible and encourage broader participation in conversations surrounding the future of artificial intelligence.
 
----
+The Projects repository contains educational initiatives, technical demonstrations, prototypes, and collaborations that support understanding of AI safety, AI security, and responsible AI.
+
+Projects may be exploratory. Their status, intended use, evidence, limitations, and safety boundaries must be described accurately. A prototype is not a validated product, and a demonstration is not proof of real-world effectiveness.
 
 ## Categories
-- Awareness Initiatives
-- Educational Projects
-- Technical Demonstrations
+- Awareness initiatives
+- Educational projects
+- Technical demonstrations and prototypes
+- Research-supporting tools
 - Collaborations
----
 
-## Project Principles
-Projects developed under Project SENTRI focus on:
-- **Accessibility** — Making AI safety understandable for diverse audiences.
-- **Education** — Encouraging informed learning and discussion.
-- **Responsibility** — Promoting thoughtful and safe engagement with AI.
-- **Openness** — Sharing knowledge and encouraging collaboration.
+## Project principles
+- **Purpose:** define the problem and intended audience.
+- **Evidence:** explain the research or technical basis.
+- **Transparency:** distinguish implemented functionality from planned work.
+- **Evaluation:** document testing, assumptions, and limitations.
+- **Safety:** consider misuse, privacy, security, and human oversight.
+- **Accessibility:** explain concepts without overstating results.
+- **Attribution:** credit contributors and third-party assets accurately.
 
----
+## Minimum project documentation
+Each substantial project should include:
+1. Overview and status.
+2. Problem statement and objectives.
+3. Intended users and use cases.
+4. Scope and non-goals.
+5. Architecture and dependencies.
+6. Methodology and implementation summary.
+7. Evaluation and test approach.
+8. Limitations and known issues.
+9. Safety, privacy, and security considerations.
+10. Setup and usage guidance, where safe and appropriate.
+11. References, licenses, and contributor credits.
+12. Maintenance and future work.
 
-## Contributing
-Contributions are welcome from students, developers, researchers, and anyone interested in AI safety awareness.
-
-You can contribute by:
-- suggesting ideas
-- improving educational materials
-- creating demonstrations
-- supporting outreach initiatives
-
----
-
-Maintained by **Project SENTRI**
+## Contributions
+Project proposals and volunteer applications are submitted through a manual appeal to the SENTRI team on the official Discord server. External contributors do not fork repositories, open pull requests, or receive GitHub write access for ordinary contributions. Maintainers review, verify, and incorporate accepted material, preserving agreed credits and provenance.
